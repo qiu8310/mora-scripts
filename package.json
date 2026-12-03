@@ -3,6 +3,7 @@
   "version": "1.9.14",
   "description": "Some collection scripts by myself",
   "scripts": {
+    "build": "NODE_OPTIONS=--openssl-legacy-provider node vendors/build.js",
     "test": "mocha -R dot libs/**/__*.js"
   },
   "bin": {
